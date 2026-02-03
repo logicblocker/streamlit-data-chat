@@ -8,12 +8,12 @@ from langchain.llms import OpenAI
 from apikey import apikey
 
 def main():
-    # Define OpenAI API KEY
+    # API key for LLM (OpenAI)
     os.environ['OPENAI_API_KEY'] = apikey
 
     # Title and description
-    st.title("OpenAI CSV Query App")
-    st.write("Upload a CSV file and query answers from your data.")
+    st.title("Streamlit Data Chat")
+    st.write("Upload a CSV file and chat with your data.")
 
     # Upload File
     file =  st.file_uploader("Upload CSV file",type=["csv"])
