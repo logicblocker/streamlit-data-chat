@@ -10,9 +10,9 @@ from html_templates import css, user_template, bot_template
 
 
 def main():
-    st.set_page_config(page_title="Pandas Agent")
-    st.subheader("OpenAI LangChain Pandas Agent Chatbot")
-    st.write("Upload a CSV or XLSX file and query answers from your data.")
+    st.set_page_config(page_title="Streamlit Data Chat")
+    st.subheader("Streamlit Data Chat")
+    st.write("Upload a CSV or XLSX file and chat with your data.")
 
     # Apply CSS
     st.write(css, unsafe_allow_html=True)

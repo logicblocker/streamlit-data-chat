@@ -15,8 +15,8 @@ def main():
     else: print("OPENAI_API_KEY is set")
 
     # Title and description
-    st.title("OpenAI CSV Query App")
-    st.write("Upload a CSV file and query answers from your data.")
+    st.title("Streamlit Data Chat")
+    st.write("Upload a CSV file and chat with your data.")
 
     # Upload File
     file =  st.file_uploader("Upload CSV file",type=["csv"])
